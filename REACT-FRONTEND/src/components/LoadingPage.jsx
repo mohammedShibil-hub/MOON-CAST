@@ -15,7 +15,7 @@ export function LoadingPage() {
                     </div>
                     
                 </div>
-                <p>Preparing Your Garage...</p>
+                <p>Where Dreams Find Their Way....</p>
             </div>
         </div>
     );
