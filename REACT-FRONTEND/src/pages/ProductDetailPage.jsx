@@ -49,7 +49,7 @@ export function ProductDetailPage() {
 
             <div className="card-detail-container">
                 <div className="product-path">Home
-                    <img src="\images\icons\icons8-right-arrow-90.png" alt="" />
+                    <img src="/images/icons/icons8-right-arrow-90.png" alt="" />
                     {product.name}
                 </div>
                 <div className="product-dtl-page">
@@ -105,19 +105,19 @@ export function ProductDetailPage() {
                         </div>
                         <div className="dtl-service-div">
                             <div className="free-delivery">
-                                <img src="\images\icons\icons8-free-delivery-100.png" alt="" />
+                                <img src="/images/icons/icons8-free-delivery-100.png" alt="" />
                                 Free Delivery
                             </div>
                             <div className="return-div">
-                                <img src="\images\icons\icons8-return-parcel-100.png" alt="" />
+                                <img src="/images/icons/icons8-return-parcel-100.png" alt="" />
                                 5 Day Return
                             </div>
                             <div className="cashon-delivery">
-                                <img src="\images\icons\icons8-rupee-100.png" alt="" />
+                                <img src="/images/icons/icons8-rupee-100.png" alt="" />
                                 cash on Delivery
                             </div>
                             <div className="secure-delivery">
-                                <img src="\images\icons\icons8-secure-delivery-100.png" alt="" />
+                                <img src="/images/icons/icons8-secure-delivery-100.png" alt="" />
                                 Secure Package
                             </div>
                         </div>
@@ -127,28 +127,28 @@ export function ProductDetailPage() {
                             </div>
                             <div className="finance-box">
                                 <div className="fdrl-bank">
-                                    <img src="\images\icons\Federal_Bank_Logo.png" alt="" />
+                                    <img src="/images/icons/Federal_Bank_Logo.png" alt="" />
                                     <div className="bank-detail">
                                         Federal Bank Credit Card EMI <br />
                                         <span>Processing Fee of ₹99 by Bank</span>
                                     </div>
                                 </div>
                                 <div className="hdfc-bank">
-                                    <img src="\images\icons\HDFC-BANK.png" alt="" />
+                                    <img src="/images/icons/HDFC-BANK.png" alt="" />
                                     <div className="bank-detail">
                                         HDFC Bank Credit Card EMI <br />
                                         <span>Processing Fee of ₹99 by Bank</span>
                                     </div>
                                 </div>
                                 <div className="icic-bank">
-                                    <img src="\images\icons\ICIC-bank.png" alt="" />
+                                    <img src="/images/icons/ICIC-bank.png" alt="" />
                                     <div className="bank-detail">
                                         ICIC Bank Credit Card EMI <br />
                                         <span>Processing Fee of ₹99 by Bank</span>
                                     </div>
                                 </div>
                                 <div className="bajaj-finance">
-                                    <img src="\images\icons\bajaj-finance.png" alt="" />
+                                    <img src="/images/icons/bajaj-finance.png" alt="" />
                                     <div className="bank-detail">
                                         BAJAJ Finance EMI <br />
                                         <span>Processing Fee of ₹99 by Bank</span>

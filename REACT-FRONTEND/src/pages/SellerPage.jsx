@@ -23,7 +23,7 @@ export function SellerPage() {
             <SellerIntract sellerIntractOpen={sellerIntractOpen} setSellerIntractOpen={setSellerIntractOpen} />
             <div className="seller-page-content">
                 <div className="firstlook-poster">
-                    <img src="\images\banner\firstlookposter.png" alt="" />
+                    <img src="/images/banner/firstlookposter.png" alt="" />
                     <div className="seller-quote">
                         <p className="quote-1">From creator's desk to collector's display.</p>
                         <p className="quote-2">Turn your passion into products collectors love.</p>
@@ -35,7 +35,7 @@ export function SellerPage() {
                 </div>
                 <div className="sell-highlights">
                     <div className="highlights">
-                        <img src="\images\banner\Pay Zero Referral Fee.png" alt="" />
+                        <img src="/images/banner/Pay Zero Referral Fee.png" alt="" />
                         <div className="hglgt-content">
                             <p>Zero Referral Fee <br /> (Under ₹1000) <br /></p>
                             <span className="sub-point" >
@@ -45,7 +45,7 @@ export function SellerPage() {
 
                     </div>
                     <div className="highlights">
-                        <img src="\images\banner\Save ₹15 per orders.png" alt="" />
+                        <img src="/images/banner/Save ₹15 per orders.png" alt="" />
                         <div className="hglgt-content">
                             <p>Save₹15 per order <br /> (Under ₹300)</p>
                             <span className="sub-point">
@@ -57,7 +57,7 @@ export function SellerPage() {
 
                     </div>
                     <div className="highlights">
-                        <img src="\images\banner\Referral Fees.png" alt="" />
+                        <img src="/images/banner/Referral Fees.png" alt="" />
                         <div className="hglgt-content">
                             <p>4%-9.5% Lower Fees <br /> (Above ₹1,000)</p>
                             <span className="sub-point">
@@ -69,7 +69,7 @@ export function SellerPage() {
 
                     </div>
                     <div className="highlights">
-                        <img src="\images\banner\Reduced Closing Fee.png" alt="" />
+                        <img src="/images/banner/Reduced Closing Fee.png" alt="" />
                         <div className="hglgt-content">
                             <p>Lower Closing Fees <br /> (₹20-₹26 per order)</p>
                             <span className="sub-point">
@@ -86,7 +86,7 @@ export function SellerPage() {
                     <div className="tutorials">
                         <div className="tutorial">
                             <div className="tutorial-img">
-                                <img src="\images\icons\document.png" alt="" />
+                                <img src="/images/icons/document.png" alt="" />
                             </div>
                             <div className="tutorial-txt">
                                 <h2>STEP 1: Register your account</h2>
@@ -98,7 +98,7 @@ export function SellerPage() {
                         </div>
                         <div className="tutorial">
                             <div className="tutorial-img">
-                                <img src="\images\icons\material-management.png" alt="" />
+                                <img src="/images/icons/material-management.png" alt="" />
                             </div>
                             <div className="tutorial-txt">
                                 <h2>STEP 2: Choose storage & shipping</h2>
@@ -109,7 +109,7 @@ export function SellerPage() {
                         </div>
                         <div className="tutorial">
                             <div className="tutorial-img">
-                                <img src="\images\icons\procurement.png" alt="" />
+                                <img src="/images/icons/procurement.png" alt="" />
                             </div>
                             <div className="tutorial-txt">
                                 <h2>STEP 3: List your products</h2>
@@ -120,7 +120,7 @@ export function SellerPage() {
                         </div>
                         <div className="tutorial">
                             <div className="tutorial-img">
-                                <img src="\images\icons\profit.png" alt="" />
+                                <img src="/images/icons/profit.png" alt="" />
                             </div>
                             <div className="tutorial-txt">
                                 <h2>STEP 4: Complete orders & get paid</h2>
@@ -146,7 +146,7 @@ export function SellerPage() {
                     </div>
 
                     <div className="reminder-image">
-                        <img src="\images\banner\moonposter1.png" alt="Illustration" />
+                        <img src="/images/banner/moonposter1.png" alt="Illustration" />
                     </div>
                 </section>
             </div>

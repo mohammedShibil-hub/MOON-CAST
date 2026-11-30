@@ -10,42 +10,42 @@ export function ProductReview() {
                         <div className="star-rating">
                             <h1>4.6</h1>
                             <div className="star-imgs">
-                                <img src="\images\icons\icons8-star-filled-100.png" alt="" />
-                                <img src="\images\icons\icons8-star-filled-100.png" alt="" />
-                                <img src="\images\icons\icons8-star-filled-100.png" alt="" />
-                                <img src="\images\icons\icons8-star-filled-100.png" alt="" />
-                                <img src="\images\icons\icons8-star-half-empty-100.png" alt="" />
+                                <img src="/images/icons/icons8-star-filled-100.png" alt="" />
+                                <img src="/images/icons/icons8-star-filled-100.png" alt="" />
+                                <img src="/images/icons/icons8-star-filled-100.png" alt="" />
+                                <img src="/images/icons/icons8-star-filled-100.png" alt="" />
+                                <img src="/images/icons/icons8-star-half-empty-100.png" alt="" />
                             </div>
                             <div className="total-count" >3 review</div>
                         </div>
                         <div className="rating-counts">
                             <div className="rating-5">
                                 5
-                                <img src="\images\icons\icons8-star-filled-100 (4).png" alt="" />
+                                <img src="/images/icons/icons8-star-filled-100 (4).png" alt="" />
                                 <div></div>
                                 2
                             </div>
                             <div className="rating-4">
                                 4
-                                <img src="\images\icons\icons8-star-filled-100.png" alt="" />
+                                <img src="/images/icons/icons8-star-filled-100.png" alt="" />
                                 <div></div>
                                 1
                             </div>
                             <div className="rating-3">
                                 3
-                                <img src="\images\icons\icons8-star-filled-100 (1).png" alt="" />
+                                <img src="/images/icons/icons8-star-filled-100 (1).png" alt="" />
                                 <div></div>
                                 0
                             </div>
                             <div className="rating-2">
                                 2
-                                <img src="\images\icons\icons8-star-filled-100 (2).png" alt="" />
+                                <img src="/images/icons/icons8-star-filled-100 (2).png" alt="" />
                                 <div></div>
                                 0
                             </div>
                             <div className="rating-1">
                                 1
-                                <img src="\images\icons\icons8-star-filled-100 (3).png" alt="" />
+                                <img src="/images/icons/icons8-star-filled-100 (3).png" alt="" />
                                 <div></div>
                                 0
                             </div>
@@ -83,11 +83,11 @@ export function ProductReview() {
                         </div>
                     </div>
                     <div className="customer-star-review">
-                        <img src="\images\icons\icons8-star-filled-100.png" alt="" />
-                        <img src="\images\icons\icons8-star-filled-100.png" alt="" />
-                        <img src="\images\icons\icons8-star-filled-100.png" alt="" />
-                        <img src="\images\icons\icons8-star-filled-100.png" alt="" />
-                        <img src="\images\icons\icons8-star-filled-100.png" alt="" />
+                        <img src="/images/icons/icons8-star-filled-100.png" alt="" />
+                        <img src="/images/icons/icons8-star-filled-100.png" alt="" />
+                        <img src="/images/icons/icons8-star-filled-100.png" alt="" />
+                        <img src="/images/icons/icons8-star-filled-100.png" alt="" />
+                        <img src="/images/icons/icons8-star-filled-100.png" alt="" />
                     </div>
                     <div className="review-container">
                         <h4 className="review-head">Good quality 👍</h4>
@@ -98,9 +98,9 @@ export function ProductReview() {
                     </div>
                     <div className="helpful-box">
                         Is this helpful ?
-                        <img src="\images\icons\icons8-like-100.png" alt="" />
+                        <img src="/images/icons/icons8-like-100.png" alt="" />
                         <div className="like-count">0</div>
-                        <img src="\images\icons\icons8-dislike-100.png" alt="" />
+                        <img src="/images/icons/icons8-dislike-100.png" alt="" />
                         <div className="dislike-count">0</div>
                     </div>
                 </div>
@@ -115,11 +115,11 @@ export function ProductReview() {
                         </div>
                     </div>
                     <div className="customer-star-review">
-                        <img src="\images\icons\icons8-star-filled-100.png" alt="" />
-                        <img src="\images\icons\icons8-star-filled-100.png" alt="" />
-                        <img src="\images\icons\icons8-star-filled-100.png" alt="" />
-                        <img src="\images\icons\icons8-star-filled-100.png" alt="" />
-                        <img src="\images\icons\icons8-star-filled-100.png" alt="" />
+                        <img src="/images/icons/icons8-star-filled-100.png" alt="" />
+                        <img src="/images/icons/icons8-star-filled-100.png" alt="" />
+                        <img src="/images/icons/icons8-star-filled-100.png" alt="" />
+                        <img src="/images/icons/icons8-star-filled-100.png" alt="" />
+                        <img src="/images/icons/icons8-star-filled-100.png" alt="" />
                     </div>
                     <div className="review-container">
                         <h4 className="review-head">Perfect for car dash</h4>
@@ -130,9 +130,9 @@ export function ProductReview() {
                     </div>
                     <div className="helpful-box">
                         Is this helpful ?
-                        <img src="\images\icons\icons8-like-100.png" alt="" />
+                        <img src="/images/icons/icons8-like-100.png" alt="" />
                         <div className="like-count">2</div>
-                        <img src="\images\icons\icons8-dislike-100.png" alt="" />
+                        <img src="/images/icons/icons8-dislike-100.png" alt="" />
                         <div className="dislike-count">0</div>
                     </div>
                 </div>
@@ -147,11 +147,11 @@ export function ProductReview() {
                         </div>
                     </div>
                     <div className="customer-star-review">
-                        <img src="\images\icons\icons8-star-filled-100.png" alt="" />
-                        <img src="\images\icons\icons8-star-filled-100.png" alt="" />
-                        <img src="\images\icons\icons8-star-filled-100.png" alt="" />
-                        <img src="\images\icons\icons8-star-filled-100.png" alt="" />
-                        <img src="\images\icons\icons8-star-filled-100 (3).png" alt="" />
+                        <img src="/images/icons/icons8-star-filled-100.png" alt="" />
+                        <img src="/images/icons/icons8-star-filled-100.png" alt="" />
+                        <img src="/images/icons/icons8-star-filled-100.png" alt="" />
+                        <img src="/images/icons/icons8-star-filled-100.png" alt="" />
+                        <img src="/images/icons/icons8-star-filled-100 (3).png" alt="" />
                     </div>
                     <div className="review-container">
                         <h4 className="review-head">Very good quality product 😀</h4>
@@ -162,9 +162,9 @@ export function ProductReview() {
                     </div>
                     <div className="helpful-box">
                         Is this helpful ?
-                        <img src="\images\icons\icons8-like-100.png" alt="" />
+                        <img src="/images/icons/icons8-like-100.png" alt="" />
                         <div className="like-count">0</div>
-                        <img src="\images\icons\icons8-dislike-100.png" alt="" />
+                        <img src="/images/icons/icons8-dislike-100.png" alt="" />
                         <div className="dislike-count">1</div>
                     </div>
                 </div>
