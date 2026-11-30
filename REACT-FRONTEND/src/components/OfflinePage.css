@@ -1,0 +1,116 @@
+.moon-offline-container {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    background: #ebebeb;
+    z-index: 999999;
+    overflow: hidden;
+}
+
+.moon-offline-content {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+/* Background */
+
+.offline-page-background {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* VAN AND TYRE CONTAINER */
+
+.offline-van-div {
+    position: absolute;
+
+    width: 40%;
+    height: 35%;
+
+    top: 36%;
+    left: 37%;
+}
+
+
+/* VAN */
+
+.offline-van {
+    position: absolute;
+
+    width: 40%;
+
+    left: 0;
+    bottom: 0;
+
+    object-fit: contain;
+}
+
+
+/* TYRE */
+
+.offline-tyre {
+    position: absolute;
+    width: 25%;
+    left: 50%;
+    top: 67%;
+    object-fit: contain;
+}
+
+
+/* CONTENT */
+
+.offline-page-content {
+    position: absolute;
+    top: 8%;
+    right: 2%;
+}
+
+.moon-offline-content h1 {
+    font-size: 40px;
+    color: #3e4f49;
+    font-weight: 800;
+}
+
+.moon-offline-content h2 {
+    font-size: 19px;
+    color: #354a43;
+    margin-top: 15px;
+}
+
+.moon-offline-content p {
+    color: #303030;
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 15px 0 30px;
+}
+
+.moon-offline-content button {
+    background: #4e635c;
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.moon-offline-content button:hover {
+    background: #354a43;
+    transform: translateY(-2px);
+}
+
+.moon-offline-content small {
+    display: block;
+    margin-top: 35px;
+    color: #282828;
+    font-size: 10px;
+    letter-spacing: 1px;
+}

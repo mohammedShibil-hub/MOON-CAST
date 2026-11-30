@@ -47,6 +47,8 @@ function App() {
         <Route path='/seller-details-form' element={<SellerDtlsForm />} />
         <Route path='/seller-dashboard' element={<SellerDashboard />} />
         <Route path='/loading' element={<LoadingPage />} />
+        <Route path='/error' element={<NotFound />} />
+        <Route path='/offline' element={<OfflinePage />} />
       </Routes>
     </CartProvider>
     </>
