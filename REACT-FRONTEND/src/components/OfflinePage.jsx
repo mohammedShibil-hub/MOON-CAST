@@ -32,10 +32,10 @@ export function OfflinePage() {
         <div className="moon-offline-container">
             
             <div className="moon-offline-content">
-                <img className="offline-page-background" src="\images\banner\desert offline background.png" alt="" />
+                <img className="offline-page-background" src="/images/banner/desert offline background.png" alt="" />
                 <div className="offline-van-div">
-                    <img className="offline-van" src="\images\icons\colour van only.png" alt="" />
-                    <img className="offline-tyre" src="\images\icons\stacked tyre.png" alt="" />
+                    <img className="offline-van" src="/images/icons/colour van only.png" alt="" />
+                    <img className="offline-tyre" src="/images/icons/stacked tyre.png" alt="" />
                 </div>
                 <div className="offline-page-content">
                     <h1>Oops! <br /> You're Off Track.</h1>
