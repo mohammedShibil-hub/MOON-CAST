@@ -55,15 +55,20 @@ export function Header({ setLoginOpen, setWishlistOpen, setAccountOpen, setHamOp
                 <div className="kids">
                     Kids
                     <div className="nav-popup">
-                        <div className="kids-popup">
-                            <a href="">1 to 3 year</a>
-                            <a href="">3 to 6 year</a>
-                            <a href="">6 to 9 year</a>
-                            <a href="">9 to 13 year</a>
-                            <a href="">Electrical Cars</a>
-                            <a href="">Electrical Bikes</a>
-                            <a href="">Ride ons</a>
-                            <a href="">Plasma Cars</a>
+                        <div className="kids-coming-soon-h">
+                            <div className="kids-blur-options-h">
+                                <a href="">1 to 3 year</a>
+                                <a href="">3 to 6 year</a>
+                                <a href="">6 to 9 year</a>
+                                <a href="">9 to 13 year</a>
+                                <a href="">Electrical Cars</a>
+                                <a href="">Electrical Bikes</a>
+                                <a href="">Ride ons</a>
+                                <a href="">Plasma Cars</a>
+                            </div>
+                            <div className="kids-coming-overlay-h">
+                                <p>LITTLE LEGENDS <br /> LOADING...</p>
+                            </div>
                         </div>
                     </div>
                 </div>

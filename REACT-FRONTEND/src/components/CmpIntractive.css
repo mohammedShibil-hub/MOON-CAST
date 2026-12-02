@@ -195,6 +195,40 @@
     color: #b56a3b;
 }
 
+.kids-coming-soon {
+    position: relative;
+    overflow: hidden;
+}
+
+.kids-blur-options {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    filter: blur(1px);
+    opacity: 0.3;
+    pointer-events: none;
+    user-select: none;
+}
+
+.kids-coming-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(211, 211, 211, 0.45);
+    backdrop-filter: blur(1px);
+    -webkit-backdrop-filter: blur(2px);
+}
+
+.kids-coming-overlay p {
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #b56a3b;
+    text-align: center;
+}
+
 .cmp-brand:hover {
     border-bottom: 3px #1E3A8A solid;
 }

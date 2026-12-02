@@ -138,6 +138,40 @@
     color: #FF8C42;
 }
 
+.kids-coming-soon-h {
+    position: relative;
+    overflow: hidden;
+}
+
+.kids-blur-options-h {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    filter: blur(1px);
+    opacity: 0.3;
+    pointer-events: none;
+    user-select: none;
+}
+
+.kids-coming-overlay-h {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(211, 211, 211, 0.45);
+    backdrop-filter: blur(1px);
+    -webkit-backdrop-filter: blur(2px);
+}
+
+.kids-coming-overlay-h p {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #b56a3b;
+    text-align: center;
+}
+
 .brand:hover .nav-popup,
 .nav-popup:hover {
     display: block;
