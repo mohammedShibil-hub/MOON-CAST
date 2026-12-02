@@ -1,7 +1,8 @@
 import { Link } from 'react-router'
+import { useState } from 'react'
 import './CmpIntractive.css'
 
-export function SearchIntract({ searchOpen, setSearchOpen}) {
+export function SearchIntract({ searchOpen, setSearchOpen }) {
     return (
         searchOpen && (
             <div className="cmp-search-overlay">
@@ -12,10 +13,17 @@ export function SearchIntract({ searchOpen, setSearchOpen}) {
                     </button>
                 </div>
             </div>
-        )    
-    )   
+        )
+    )
 }
 export function HamburgerIntract({ hamOpen, setHamOpen, setWishlistOpen }) {
+
+    const [activePopup, setActivePopup] = useState(null);
+
+    const togglePopup = (name) => {
+        setActivePopup(activePopup === name ? null : name);
+    };
+
     return (
         hamOpen && (
             <div className="sideNav-overlay">
@@ -25,80 +33,113 @@ export function HamburgerIntract({ hamOpen, setHamOpen, setWishlistOpen }) {
                     </button>
                     <div className="hamburger-options">
                         <div className="cmp-category">
-                            Category
-                            <div className="cmp-nav-popup">
-                                <div className="cmp-category-popup">
-                                    <a href="">New Arrivals</a>
-                                    <a href="">Trendings</a>
-                                    <a href="">Diecast Cars</a>
-                                    <a href="">Diecast Bikes</a>
-                                    <a href="">Diecast Suvs</a>
-                                    <a href="">Diorama</a>
-                                    <a href="">Accessories</a>
-                                    <a href="">classical Models</a>
-                                    <a href="">DieCast</a>
-                                    <a href="">Rare Models</a>
-                                    <a href="">RC Cars</a>
-                                    <a href="">Hobby Grade RC</a>
-                                    <a href="">Others</a>
-                                </div>
+                            <div className={`option-buttons ${activePopup === 'category' ? 'active' : ''}`}
+                                onClick={() => togglePopup('category')}>
+                                <img src="/images/icons/icons8-category-100.png" alt="" />
+                                Category
+                                <i className="nav-active-dot" />
                             </div>
+                            {activePopup === 'category' && (
+                                <div className="cmp-nav-popup">
+                                    <div className="cmp-category-popup">
+                                        <a href="">New Arrivals</a>
+                                        <a href="">Trendings</a>
+                                        <a href="">Diecast Cars</a>
+                                        <a href="">Diecast Bikes</a>
+                                        <a href="">Diecast Suvs</a>
+                                        <a href="">Diorama</a>
+                                        <a href="">Accessories</a>
+                                        <a href="">classical Models</a>
+                                        <a href="">DieCast</a>
+                                        <a href="">Rare Models</a>
+                                        <a href="">RC Cars</a>
+                                        <a href="">Hobby Grade RC</a>
+                                        <a href="">Others</a>
+                                    </div>
+                                </div>
+                            )}
                         </div>
                         <div className="cmp-kids">
-                            Kids
-                            <div className="cmp-nav-popup">
-                                <div className="cmp-kids-popup">
-                                    <a href="">1 to 3 year</a>
-                                    <a href="">3 to 6 year</a>
-                                    <a href="">6 to 9 year</a>
-                                    <a href="">9 to 13 year</a>
-                                    <a href="">Electrical Cars</a>
-                                    <a href="">Electrical Bikes</a>
-                                    <a href="">Ride ons</a>
-                                    <a href="">Plasma Cars</a>
-                                </div>
+                            <div className={`option-buttons ${activePopup === 'kids' ? 'active' : ''}`}
+                                onClick={() => togglePopup('kids')}>
+                                <img src="/images/icons/icons8-toy-train-100.png" alt="" />
+                                Kids
+                                <i className="nav-active-dot" />
                             </div>
+                            {activePopup === 'kids' && (
+                                <div className="cmp-nav-popup">
+                                    <div className="cmp-kids-popup">
+                                        <a href="">1 to 3 year</a>
+                                        <a href="">3 to 6 year</a>
+                                        <a href="">6 to 9 year</a>
+                                        <a href="">9 to 13 year</a>
+                                        <a href="">Electrical Cars</a>
+                                        <a href="">Electrical Bikes</a>
+                                        <a href="">Ride ons</a>
+                                        <a href="">Plasma Cars</a>
+                                    </div>
+                                </div>
+                            )}
                         </div>
                         <div className="cmp-brand">
-                            Brand
-                            <div className="cmp-nav-popup">
-                                <div className="cmp-brand-popup">
-                                    <a href="">
-                                        <img src="/images/banner/hotwheels-logo.jpg" alt="hotwheels brand" />
-                                    </a>
-                                    <a href="">
-                                        <img src="/images/banner/greenlight-logo.jpg" alt="greenlight brand" />
-                                    </a>
-                                    <a href="">
-                                        <img src="/images/banner/majorette-logo.jpg" alt="majorette brand" />
-                                    </a>
-                                    <a href="">
-                                        <img src="/images/banner/matchbox-logo.jpg" alt="matchbox brand" />
-                                    </a>
-                                    <a href="">
-                                        <img src="/images/banner/jada-logo.avif" alt="jada brand" />
-                                    </a>
-                                    <a href="">
-                                        <img src="/images/banner/m2machine-logo.avif"
-                                            alt="m2 machine brand" />
-                                    </a>
-                                    <a href="">
-                                        <img src="/images/banner/mini-gt-logo.webp" alt="minigt-brand" />
-                                    </a>
-                                </div>
+                            <div className={`option-buttons ${activePopup === 'brand' ? 'active' : ''}`}
+                                onClick={() => togglePopup('brand')}>
+                                <img src="/images/icons/icons8-brand-100.png" alt="" />
+                                Brand
+                                <i className="nav-active-dot" />
                             </div>
+                            {activePopup === 'brand' && (
+                                <div className="cmp-nav-popup">
+                                    <div className="cmp-brand-popup">
+                                        <a href="">
+                                            <img src="/images/banner/hotwheels-logo.jpg" alt="hotwheels brand" />
+                                        </a>
+                                        <a href="">
+                                            <img src="/images/banner/greenlight-logo.jpg" alt="greenlight brand" />
+                                        </a>
+                                        <a href="">
+                                            <img src="/images/banner/majorette-logo.jpg" alt="majorette brand" />
+                                        </a>
+                                        <a href="">
+                                            <img src="/images/banner/matchbox-logo.jpg" alt="matchbox brand" />
+                                        </a>
+                                        <a href="">
+                                            <img src="/images/banner/jada-logo.avif" alt="jada brand" />
+                                        </a>
+                                        <a href="">
+                                            <img src="/images/banner/m2machine-logo.avif"
+                                                alt="m2 machine brand" />
+                                        </a>
+                                        <a href="">
+                                            <img src="/images/banner/mini-gt-logo.webp" alt="minigt-brand" />
+                                        </a>
+                                    </div>
+                                </div>
+                            )}
                         </div>
                         <div className="cmp-wishlist" onClick={() => setWishlistOpen(true)}>
-                            Wishlist
+                            <div className="option-buttons">
+                                <img src="/images/icons/icons-heart-100.png" alt="" />
+                                Wishlist
+                            </div>
                         </div>
                         <Link className="cmp-sell-product" to="/startSelling">
-                            Start Selling
+                            <div className="option-buttons">
+                                <img src="/images/icons/icons8-shop-plus.png" alt="" />
+                                Start Selling
+                            </div>
                         </Link>
                         <Link className="cmp-about-us" to="/aboutus">
-                            About-us
+                            <div className="option-buttons">
+                                <img src="/images/icons/icons8-team-100.png" alt="" />
+                                About-us
+                            </div>
                         </Link>
                         <Link className="cmp-contact-us" to="/contactus">
-                            Contact-us
+                            <div className="option-buttons">
+                                <img src="/images/icons/icons8-call-100.png" alt="" />
+                                Contact-us
+                            </div>
                         </Link>
                     </div>
                 </div>
@@ -107,7 +148,7 @@ export function HamburgerIntract({ hamOpen, setHamOpen, setWishlistOpen }) {
     )
 }
 
-export function WishlistIntract({wishlistOpen, setWishlistOpen}) {
+export function WishlistIntract({ wishlistOpen, setWishlistOpen }) {
     return (
         wishlistOpen && (
             <div className="wishlist-overlay" id="whishlist-overlay">
