@@ -15,6 +15,7 @@ import { SellerDashboard } from './pages/SellerDashboard'
 import { NotFound } from './components/NotFound'
 import { OfflinePage } from './components/OfflinePage'
 import { LoadingPage } from './components/LoadingPage'
+import { AdminDashboard } from './admin/AdminDashboard'
 
 function App() {
   const [showIntro, setShowIntro] = useState(true);
@@ -46,9 +47,11 @@ function App() {
         <Route path='/startSelling' element={<SellerPage />} />
         <Route path='/seller-details-form' element={<SellerDtlsForm />} />
         <Route path='/seller-dashboard' element={<SellerDashboard />} />
+        <Route path='/admin' element={<AdminDashboard />} />
         <Route path='/loading' element={<LoadingPage />} />
         <Route path='/error' element={<NotFound />} />
         <Route path='/offline' element={<OfflinePage />} />
+
       </Routes>
     </CartProvider>
     </>
